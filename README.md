@@ -32,7 +32,6 @@ Por lo general, la conexión funciona así:
 3. El servidor revisa el usuario y la contraseña.
 4. Si los datos son correctos, el cliente envía una consulta.
 5. El servidor responde con el resultado.
-Figura 1. Conexión entre un cliente y un servidor de bases de datos.
  
 3.3. MariaDB
 MariaDB es un programa que permite crear y administrar bases de datos. Es de código abierto y surgió como una alternativa a MySQL.
@@ -67,8 +66,6 @@ sudo systemctl status mariadb
 
 También se puede ingresar a la consola con:
 sudo mariadb
-
-Figura 2. Instalación del servidor MariaDB en Ubuntu Server.
  
 4.2. Instalación de MySQL
 Si se desea trabajar con MySQL, los comandos son parecidos:
@@ -92,8 +89,6 @@ IDENTIFIED BY 'ClaveSegura123!';
 
 Para consultar las bases de datos creadas:
 SHOW DATABASES;
-
-Figura 3. Ejemplo de creación de una base de datos y un usuario.
  
 4.5. Asignar permisos con GRANT
 Después de crear un usuario, hay que definir qué acciones puede realizar. En este ejemplo podrá consultar e insertar información en la base institucion:
@@ -131,8 +126,6 @@ Al final del archivo se puede agregar una sección como esta para compartir una 
    browseable = yes
    read only = no
    valid users = luis
-
-Figura 4. Ejemplo de configuración de una carpeta compartida en Samba.
  
 4.10. Usuarios de Samba
 Primero se crea el usuario en Ubuntu:
@@ -153,8 +146,6 @@ Desde el Explorador de archivos de Windows se puede escribir la dirección del s
 \\192.168.1.100\Documentos
 
 La dirección IP del ejemplo debe reemplazarse por la dirección real del servidor.
-
-Figura 5. Ejemplo de acceso a una carpeta compartida desde Windows.
  
 4.13. Otras opciones: NFS y SFTP
 Además de Samba, existen otras formas de compartir o transferir archivos:
