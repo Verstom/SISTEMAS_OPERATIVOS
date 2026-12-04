@@ -9,6 +9,11 @@ En este trabajo investigué dos servicios que se usan mucho en empresas e instit
 Un servidor de bases de datos guarda información ordenada para que las aplicaciones puedan consultarla. MariaDB y MySQL son dos opciones conocidas. Samba, por su parte, permite compartir archivos entre computadoras, incluso cuando unas usan Linux y otras Windows.
 
 En las siguientes páginas explico para qué sirven, cómo se instalan y qué cuidados básicos ayudan a mantenerlos seguros.
+
+**Figura 1. Esquema general de los servidores de bases de datos y Samba.**
+
+![Diagrama de servidores](imagenes8/diagrama_servidores.png)
+
 2. Objetivos
 Objetivo general
 
