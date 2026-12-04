@@ -1,9 +1,18 @@
-#Grupo 2: Servidor de base de datos y servidor de archivos (Samba)
-**Estudiante:** Luis Illescas
-**Asignatura:** Sistemas Operativos
-**Semana:** 8
+# Grupo 2: Servidor de base de datos y servidor de archivos (Samba)
+
+**Estudiante:** Luis Illescas  
+**Asignatura:** Sistemas Operativos  
+**Semana:** 8  
 **Institución:** Instituto Superior Tecnológico Sudamericano  
-##1. Introducción
+
+**Figura 1. Esquema general de los servidores de bases de datos y Samba.**
+
+![Diagrama de servidores](<imagenes8/Servidores de bases de datos y Samba.png>)
+
+---
+
+## 1. Introducción
+
 En este trabajo investigué dos servicios que se usan mucho en empresas e instituciones: los servidores de bases de datos y Samba.
 
 Un servidor de bases de datos guarda información ordenada para que las aplicaciones puedan consultarla. MariaDB y MySQL son dos opciones conocidas. Samba, por su parte, permite compartir archivos entre computadoras, incluso cuando unas usan Linux y otras Windows.
