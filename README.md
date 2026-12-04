@@ -163,7 +163,7 @@ CREATE TABLE estudiantes (
 
 Para agregar un estudiante:
 INSERT INTO estudiantes (nombre, correo)
-VALUES ('Carlos Perez', 'carlos@email.com');
+VALUES ('Sara Rodriguez', 'sara@email.com');
 
 Y para revisar los registros:
 SELECT * FROM estudiantes;
